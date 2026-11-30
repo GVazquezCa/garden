@@ -352,20 +352,14 @@ article tbody {
   font-style: italic;
   font-size: 0.9rem;
 }
-.index-tabla {
-  article, .page-content {
-    font-size: 1rem !important;
-    max-width: 900px;
-  }
-  article > p:first-of-type::first-letter {
-    font-size: 1rem;
-    font-weight: normal;
-    float: none;
-    margin: 0;
-  }
+.wide-page article, .wide-page .page-content {
+  font-size: 1rem !important;
+  max-width: 960px !important;
 }
-[data-slug="audiovisual/index"] {
-  article, .page-content { font-size: 1rem !important; max-width: 960px; }
-  article > p:first-of-type::first-letter { font-size: 1rem !important; font-weight: normal !important; float: none !important; margin: 0 !important; }
+.wide-page article > p:first-of-type::first-letter {
+  font-size: 1rem !important;
+  font-weight: normal !important;
+  float: none !important;
+  margin: 0 !important;
 }
 }

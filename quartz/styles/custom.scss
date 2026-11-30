@@ -364,4 +364,8 @@ article tbody {
     margin: 0;
   }
 }
+[data-slug="audiovisual/index"] {
+  article, .page-content { font-size: 1rem !important; max-width: 960px; }
+  article > p:first-of-type::first-letter { font-size: 1rem !important; font-weight: normal !important; float: none !important; margin: 0 !important; }
+}
 }

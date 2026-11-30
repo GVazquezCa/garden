@@ -3,11 +3,12 @@ title: "Dando de comer a los robots"
 date: 2025-05-01
 ---
 
-*Quiero recuperar en mi Substack algunos artículos que he ido escribiendo en años pasados. El primero es este. Es de 2017, así que han pasado muchas cosas desde entonces, pero creo que el mensaje central se mantiene. El original está [aquí](https://www.eldiario.es/ultima-llamada/dando-comer-robots_132_3568050.html). *
-
-*La idea de este artículo se me ocurrió al leer las ideas de David Graeber sobre la automatización. Le escribí contándoselas (en un mail en el que le dejaba claro lo tremendamente fan que soy) y no le hizo ni puta gracia. Me dijo que alguien que tenía esas ideas tenía que estar loca o ser una fascista, me rompió el corazón, y luego se murió, así que supongo que nunca vamos a arreglar lo nuestro.*
-
-*La verdad que yo creo que no era para tanto. Ahí va. *
+> [!nota]
+> *Quiero recuperar en mi Substack algunos artículos que he ido escribiendo en años pasados. El primero es este. Es de 2017, así que han pasado muchas cosas desde entonces, pero creo que el mensaje central se mantiene. El original está [aquí](https://www.eldiario.es/ultima-llamada/dando-comer-robots_132_3568050.html). *
+>
+> *La idea de este artículo se me ocurrió al leer las ideas de David Graeber sobre la automatización. Le escribí contándoselas (en un mail en el que le dejaba claro lo tremendamente fan que soy) y no le hizo ni puta gracia. Me dijo que alguien que tenía esas ideas tenía que estar loca o ser una fascista, me rompió el corazón, y luego se murió, así que supongo que nunca vamos a arreglar lo nuestro.*
+>
+> *La verdad que yo creo que no era para tanto. Ahí va. *
 
 Cuando era pequeña, los Supersónicos me convencieron de que para 2017 tendría sin lugar a dudas un robot doméstico que me librase de las anodinas tareas de la casa. Aunque no den tanta compañía ni se presten a *gags* cómicos, está claro que la lavadora o la vitrocerámica me han ahorrado tardes de congelarme las manos en el río o partir leña con un hacha, tardes que no tuvo mi bisabuela.
 

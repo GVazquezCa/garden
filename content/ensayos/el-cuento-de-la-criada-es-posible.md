@@ -3,16 +3,18 @@ title: "El cuento de la criada: ¿es posible un ecologismo patriarcal?"
 date: 2025-05-01
 ---
 
-[See the English version of this article [here](https://open.substack.com/pub/thisis0fine/p/the-handmaids-tale-is-an-environmentally?r=25lu25&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true)]
-
-*Estoy recopilando aquí artículos que he ido escribiendo durante los últimos años. Este es de 2018, cuando acababa de salir la segunda temporada del Cuento de la Criada, y el original está [aquí](https://www.elsaltodiario.com/saltamontes/el-cuento-de-la-criada-es-posible-un-ecologismo-patriarcal). La verdad es que hace unos años tenía mucho más interés en escribir sobre “lo que creo que habría que hacer” en el mundo, y ahora ya no estoy ahí. A día de hoy estoy mucho más en contentarme con compartir mi opinión, aunque supongo que estos artículos también sirven para eso.*
-
-*Creo que no me vi el resto de la serie.*
+> [!nota]
+> [See the English version of this article [here](https://open.substack.com/pub/thisis0fine/p/the-handmaids-tale-is-an-environmentally?r=25lu25&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true)]
+>
+> *Estoy recopilando aquí artículos que he ido escribiendo durante los últimos años. Este es de 2018, cuando acababa de salir la segunda temporada del Cuento de la Criada, y el original está [aquí](https://www.elsaltodiario.com/saltamontes/el-cuento-de-la-criada-es-posible-un-ecologismo-patriarcal). La verdad es que hace unos años tenía mucho más interés en escribir sobre “lo que creo que habría que hacer” en el mundo, y ahora ya no estoy ahí. A día de hoy estoy mucho más en contentarme con compartir mi opinión, aunque supongo que estos artículos también sirven para eso.*
+>
+> *Creo que no me vi el resto de la serie.*
 
 [
+
 ![](https://substack-post-media.s3.amazonaws.com/public/images/22aa7d51-b58c-4a18-b6bf-d2df0ae8c8ff_800x449.jpeg)
 
-](https://substackcdn.com/image/fetch/$s_!Tudc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22aa7d51-b58c-4a18-b6bf-d2df0ae8c8ff_800x449.jpeg)
+]
 
 ***Atención:** este artículo contiene spoilers sobre la trama de El Cuento de la Criada, aunque no sobre el tipo de aspectos particulares que te arruinarían los giros de guión. De todas formas, si no has leído el libro o visto la serie te recomendamos que vayas a hacerlo ahora (según [BingeClock](https://www.bingeclock.com/s/the-handmaids-tale/) son once horas, así que podrías tenerlo para mañana por la mañana)…¿ya? Pues allá vamos.*
 

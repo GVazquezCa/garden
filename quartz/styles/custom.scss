@@ -362,4 +362,25 @@ article tbody {
   float: none !important;
   margin: 0 !important;
 }
+.callout[data-callout="nota"] {
+  background-color: transparent;
+  border: none;
+  border-left: 2px solid var(--gray);
+  border-radius: 0;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1.5rem;
+
+  .callout-title {
+    display: none; // ocultar el título "nota"
+  }
+
+  .callout-content {
+    font-size: 0.85em;
+    color: var(--darkgray);
+    
+    p {
+      margin-bottom: 0.4rem;
+    }
+  }
+}
 }

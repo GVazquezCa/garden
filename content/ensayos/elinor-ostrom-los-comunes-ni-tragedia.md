@@ -3,14 +3,16 @@ title: "Elinor Ostrom: Los comunes, ni tragedia ni panacea"
 date: 2025-05-05
 ---
 
-[English version of this article [here](https://open.substack.com/pub/thisis0fine/p/elinor-ostrom-the-commons-neither?r=25lu25&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true)]
-
-*Estoy recopilando/traduciendo algunos artículos que he escrito en los últimos años (dentro de poco se acabarán y no me quedarán excusas para no escribir textos originales). Este se publicó originalmente [aquí](https://www.elsaltodiario.com/saltamontes/elinor-ostrom).*
+> [!nota]
+> [English version of this article [here](https://open.substack.com/pub/thisis0fine/p/elinor-ostrom-the-commons-neither?r=25lu25&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true)]
+>
+> *Estoy recopilando/traduciendo algunos artículos que he escrito en los últimos años (dentro de poco se acabarán y no me quedarán excusas para no escribir textos originales). Este se publicó originalmente [aquí](https://www.elsaltodiario.com/saltamontes/elinor-ostrom).*
 
 [
+
 ![](https://substack-post-media.s3.amazonaws.com/public/images/be095ff1-2b9b-452e-96d0-a476e9e8912e_800x445.jpeg)
 
-- ](https://substackcdn.com/image/fetch/$s_!BLxI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbe095ff1-2b9b-452e-96d0-a476e9e8912e_800x445.jpeg)En el año 1968, un señor llamado Garrett Hardin publicó en Science un artículo titulado “La tragedia de los comunes”, que supuso un argumento potentísimo para defender desde un punto de vista económico-neoliberal la privatización de los recursos naturales. A estas alturas el proyecto de acumulación capitalista estaba a tope de salud y bien en funcionamiento desde hacía tiempo, pero digamos que esto tampoco vino mal para la vuelta de tuerca que daría en las siguientes décadas.
+- ]En el año 1968, un señor llamado Garrett Hardin publicó en Science un artículo titulado “La tragedia de los comunes”, que supuso un argumento potentísimo para defender desde un punto de vista económico-neoliberal la privatización de los recursos naturales. A estas alturas el proyecto de acumulación capitalista estaba a tope de salud y bien en funcionamiento desde hacía tiempo, pero digamos que esto tampoco vino mal para la vuelta de tuerca que daría en las siguientes décadas.
 
 La teoría de Hardin era la siguiente: cuando un recurso natural ⎼en su ejemplo, los pastos de Inglaterra⎼ está abierto para que todo el mundo lo use, cada individuo lo explotará al máximo aunque sepa que eso lleva a su degradación y destrucción, porque si no lo hace él, lo hará otro. Hardin lo llama tragedia, no sólo porque el resultado sea indeseable, sino porque lo considera inevitable.
 

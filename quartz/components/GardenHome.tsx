@@ -12,6 +12,11 @@ export default (() => {
       .sort((a, b) => (b.dates?.created?.getTime() ?? 0) - (a.dates?.created?.getTime() ?? 0))
       .slice(0, 5)
 
+    const audiovisual = allFiles
+      .filter((f) => f.slug?.startsWith("audiovisual/") && f.slug !== "audiovisual/index")
+      .sort((a, b) => (b.dates?.created?.getTime() ?? 0) - (a.dates?.created?.getTime() ?? 0))
+      .slice(0, 5)
+
     return (
       <div class="garden-home">
         <div class="garden-intro">
@@ -22,41 +27,40 @@ export default (() => {
             <em>Aprender en público</em>.
           </p>
         </div>
-
         <div class="garden-columnas" style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
           <div class="garden-col">
             <a href="/ensayos" class="garden-col-titulo">Ensayos →</a>
             <ul class="garden-lista">
-              <li class="garden-vacio">Próximamente</li>
+              {ensayos.length === 0 && <li class="garden-vacio">Próximamente</li>}
+              {ensayos.map((f) => (
+                <li><a href={`/${f.slug}`}>{f.frontmatter?.title ?? f.slug}</a></li>
+              ))}
             </ul>
           </div>
-
           <div class="garden-col">
             <a href="/notas" class="garden-col-titulo">Notas →</a>
             <ul class="garden-lista">
               {notas.length === 0 && <li class="garden-vacio">Próximamente</li>}
               {notas.map((f) => (
-                <li>
-                  <a href={`/${f.slug}`}>{f.frontmatter?.title ?? f.slug}</a>
-                </li>
+                <li><a href={`/${f.slug}`}>{f.frontmatter?.title ?? f.slug}</a></li>
               ))}
             </ul>
           </div>
-
           <div class="garden-col">
             <a href="/audiovisual" class="garden-col-titulo">Audiovisual →</a>
             <ul class="garden-lista">
-              <li class="garden-vacio">Próximamente</li>
+              {audiovisual.length === 0 && <li class="garden-vacio">Próximamente</li>}
+              {audiovisual.map((f) => (
+                <li><a href={`/${f.slug}`}>{f.frontmatter?.title ?? f.slug}</a></li>
+              ))}
             </ul>
           </div>
-
           <div class="garden-col">
             <a href="/inputs" class="garden-col-titulo">Inputs →</a>
             <ul class="garden-lista">
               <li class="garden-vacio">Próximamente</li>
             </ul>
           </div>
-
           <div class="garden-col">
             <a href="/garabatos" class="garden-col-titulo">Garabatos →</a>
             <ul class="garden-lista">
@@ -67,6 +71,5 @@ export default (() => {
       </div>
     )
   }
-
   return GardenHome
 }) satisfies QuartzComponentConstructor

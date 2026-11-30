@@ -9,6 +9,11 @@ date: 2025-05-01
 
 *Creo que no me vi el resto de la serie.*
 
+[
+![](https://substack-post-media.s3.amazonaws.com/public/images/22aa7d51-b58c-4a18-b6bf-d2df0ae8c8ff_800x449.jpeg)
+
+](https://substackcdn.com/image/fetch/$s_!Tudc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22aa7d51-b58c-4a18-b6bf-d2df0ae8c8ff_800x449.jpeg)
+
 ***Atención:** este artículo contiene spoilers sobre la trama de El Cuento de la Criada, aunque no sobre el tipo de aspectos particulares que te arruinarían los giros de guión. De todas formas, si no has leído el libro o visto la serie te recomendamos que vayas a hacerlo ahora (según [BingeClock](https://www.bingeclock.com/s/the-handmaids-tale/) son once horas, así que podrías tenerlo para mañana por la mañana)…¿ya? Pues allá vamos.*
 
 El Cuento de la Criada es un libro escrito en 1985 por la canadiense Margaret Atwood, y convertido en una serie por Hulu en 2017 (la segunda temporada se ha estrenado la semana pasada).
@@ -36,4 +41,3 @@ Es más, es probable que, conforme los problemas ambientales a los que nos enfre
 Recordémoslo cuando llegue el momento en el que la tía Lidia nos mire y pensemos en si tirar la piedra al suelo.
 
 Nolite Te Bastardes Carborundorum.
-

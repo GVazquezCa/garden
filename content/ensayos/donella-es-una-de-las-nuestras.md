@@ -7,6 +7,11 @@ date: 2025-05-02
 
 *Estoy recopilando y traduciendo artículos antiguos. Este es de 2020 (no era el primero) y demuestra que mi crush con Donella ya va para varios años, y no me escondo. Es es una especie de introducción con enlaces a sus vídeos más importantes. La amo. El original está [aquí](https://www.elsaltodiario.com/saltamontes/donella-es-una-de-las-nuestras). *
 
+[
+![](https://substack-post-media.s3.amazonaws.com/public/images/95c304ed-c1c5-46d3-bbda-531030cff6c6_800x424.jpeg)
+
+](https://substackcdn.com/image/fetch/$s_!gfjy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95c304ed-c1c5-46d3-bbda-531030cff6c6_800x424.jpeg)
+
 Donella Meadows fue una científica especializada en dinámica de sistemas complejos, todos estos sistemas –la economía, un bosque, un grupo humano– en los que los elementos están interconectados entre sí como una maraña, no como una línea de montaje. Lo que más le gustaba a Donella, a la que al parecer todo el mundo llamaba Dana, era ir por la vida identificando relaciones, bucles de realimentación y cosas por el estilo.
 
 Si te interesan los temas medioambientales a lo mejor has oído hablar de un informe de los 70 que se llamaba *Los límites del crecimiento*. El cliché que tenemos ahora de que “no se puede crecer infinitamente en un planeta finito” empezó a serlo gracias a informes como este, y Donella fue una de las autoras. El grupo del MIT (Instituto de Tecnología de Massachusetts) que lo redactó fue el primero en modelar cómo con el consumo de recursos que tenía la sociedad, los problemas ambientales iban a volverse muy graves de forma muy rápida. En las revisiones posteriores se ha visto que se quedaron cortos.
@@ -32,4 +37,3 @@ Para explicar cómo influye el paradigma en un sistema pone el ejemplo del proye
 El tercero de los vídeos que recomiendo es *[Down to Earth](https://www.youtube.com/watch?v=bxowxs22jFk)*, el mejor si lo que necesitas es una dosis de optimismo para fliparte y pensar que vamos a llegar a tiempo para “salvar” el planeta. A ratos se pone un poco comeflores de más, pero cada cual tiene su estilo, ¿no? Habla de la importancia de poder visualizar los escenarios utópicos hacia los que nos gustaría dirigirnos, antes de ponernos a pensar en su viabilidad. De cómo este es un paso que nos saltamos habitualmente, porque exponer lo que queremos ante los demás (y ante nosotras mismas) supone una vulnerabilidad que no sabemos soportar del todo bien, y porque militar desde el cinismo resulta mucho menos arriesgado y, sobre todo, menos doloroso.
 
 En resumen, Donella fue una mujer que trabajaba todas las ramas de la lucha ambientalista: desde el análisis científico-académico al político, desde el compromiso con un proyecto anclado en tierra al análisis espiritual y emocional de cómo nos afecta enfrentarnos a un futuro incierto. Para quienes queremos comprender y transformar el mundo desde una perspectiva ecofeminista, Donella fue y es, sin duda, una aliada inigualable.
-

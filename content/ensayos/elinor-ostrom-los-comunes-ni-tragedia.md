@@ -8,6 +8,7 @@ date: 2025-05-05
 *Estoy recopilando/traduciendo algunos artículos que he escrito en los últimos años (dentro de poco se acabarán y no me quedarán excusas para no escribir textos originales). Este se publicó originalmente [aquí](https://www.elsaltodiario.com/saltamontes/elinor-ostrom).*
 
 [
+![](https://substack-post-media.s3.amazonaws.com/public/images/be095ff1-2b9b-452e-96d0-a476e9e8912e_800x445.jpeg)
 
 - ](https://substackcdn.com/image/fetch/$s_!BLxI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbe095ff1-2b9b-452e-96d0-a476e9e8912e_800x445.jpeg)En el año 1968, un señor llamado Garrett Hardin publicó en Science un artículo titulado “La tragedia de los comunes”, que supuso un argumento potentísimo para defender desde un punto de vista económico-neoliberal la privatización de los recursos naturales. A estas alturas el proyecto de acumulación capitalista estaba a tope de salud y bien en funcionamiento desde hacía tiempo, pero digamos que esto tampoco vino mal para la vuelta de tuerca que daría en las siguientes décadas.
 
@@ -48,4 +49,3 @@ Tratar de aplicar la gestión privada a todo sale: mal. Las leyes y la regulaci�
 A veces será necesario un modelo de privatización. A veces, que un organismo público tome el control. A veces, un sistema de gobernanza a varios niveles que combine diferentes fórmulas. Los sistemas de organización política son complejos y, aunque esto sea una obviedad, parece que como sociedad seguimos actuando como si no fuera así. De hecho, muchos de los problemas ecológicos que tratamos de resolver con I+D tecnológico seguramente se resolverían mejor con I+D político y social, pero estamos en 2020 y a veces parece que esto sigue siendo impensable.
 
 Elinor Ostrom ganó un Nobel de Economía por describir que, al contrario de lo que algunos estaban gritando a los cuatro vientos, la gente es capaz de organizarse y administrar de forma responsable los recursos de los que dependen. Redescubrir esta verdad y comenzar a actuar en consecuencia debería ser una de las claves que tengamos en cuenta a la hora de enfrentarnos a los desafíos ecosociales que tenemos por delante.
-

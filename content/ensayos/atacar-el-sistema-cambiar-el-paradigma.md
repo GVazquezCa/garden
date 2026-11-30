@@ -7,7 +7,10 @@ date: 2025-05-05
 
 *Estoy recopilando/traduciendo textos antiguos. Este es de 2019, y el original está [aquí](https://ctxt.es/es/20190619/Firmas/26815/donella-meadows-dinamica-de-sistemas-acciones-individuales-ecofeminismo-gabriela-vazquez.htm).*
 
-Rommel Diaz /Pixabay
+[
+![](https://substack-post-media.s3.amazonaws.com/public/images/542b54da-bb61-4313-8c24-37742ccf895b_800x533.jpeg)
+
+](https://substackcdn.com/image/fetch/$s_!2SU4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F542b54da-bb61-4313-8c24-37742ccf895b_800x533.jpeg)Rommel Diaz /Pixabay
 
 Lo hemos oído mil veces, “¿pero yo sola qué voy a hacer?”, “es que la gente…”, todo eso. Sabemos que nuestros retos más importantes no dependen de procesos lineales, mecánicos – pulsas el interruptor y se enciende la bombilla – sino que están inmersos en una maraña de hilos interconectados a los que da vértigo mirar. La economía, los ecosistemas, las relaciones de un barrio son sistemas complejos en los que tirar de un hilo hace que se muevan todos los demás. Así que nos movemos a ciegas por la maraña, haciendo en cada momento lo que la intuición nos dice, y rezando porque el resultado de todas estas intuiciones nos lleve a buen puerto. Y, la verdad, en la mayoría de los casos esto es seguramente lo máximo a lo que podemos aspirar.
 
@@ -36,4 +39,3 @@ Es en esta narrativa donde está el centro de la maraña. No es algo que se deci
 Un paradigma se puede cambiar –y se hace– a golpe de talonario. La contrarreforma neoliberal se ha valido de la gota malaya constante de la publicidad, de las series y películas, de los departamentos universitarios, pero este es un atajo de otra forma de construcción de un paradigma, el tiempo de exposición, y aquí volvemos a los hábitos que habíamos dejado en el fondo de la lista: intentar vivir en un mundo que aún no existe es difícil y a veces frustrante, pero es lo que hace que se vaya afianzando ese nuevo paradigma en nuestras cabezas. Y cuando lo vamos construyendo en el mundo físico y dejamos que otras personas vivan en él, a la maraña de hilos le cae una gota de tinta que de repente se va extendiendo, y una huerta no es una huerta y una bici no es una bici.
 
 Es decir, que mediante esas acciones cotidianas, diarias, que en principio no tenían una gran influencia sobre el sistema, en realidad podríamos estar afianzando el nuevo paradigma en nuestras propias mentes, haciendo que permee a las mentes que nos rodean. Teniendo esto en cuenta se puede actuar en los últimos escalones de la lista, con la vista puesta en los puestos de arriba del todo. Al final, como siempre en la maraña, todo está conectado.
-

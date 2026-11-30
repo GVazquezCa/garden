@@ -3,6 +3,11 @@ title: "¿Quién paga a ChatGPT?"
 date: 2025-07-24
 ---
 
+[
+![](https://substack-post-media.s3.amazonaws.com/public/images/9d1a79ca-4b4f-4d78-bb5b-a4dff861efc5_474x474.jpeg)
+
+](https://substackcdn.com/image/fetch/$s_!5aq2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d1a79ca-4b4f-4d78-bb5b-a4dff861efc5_474x474.jpeg)
+
 La militancia ecologista tiene cierta parte de dieta, cierta parte de orgullo y control y, también, de resentimiento. Comer otra vez un pan de centeno denso, con sabores “complejos”, por el que has pagado 6€, cuando sabes bien lo fácil que sería comprar la barra precongelada de 50 céntimos, nada compleja, nada orgullosa, debajo de casa. Ver los reels de Bali desde una casa rural en el Alto Tajo. El placer culpable de comprar en el H&M algo que es de tu color y de tu talla, y luego decir que es del Humana.
 
 Es pronto para saber si te gusta este blog, pero si vas a lo loco puedes suscribirte del tirón
@@ -27,7 +32,10 @@ Al ser finitas, todo lo que gastemos ahora deja de estar disponible para quien v
 
 En cuestiones ambientales, hace tiempo que está demodé lo de tratar de concienciar en torno a la culpa, y lo entiendo: la culpa y la frustración nos desconectan, desconectar nos lleva a los vídeos de gatitos, y así sigue la rueda. No es una cuestión de culpa, ni siquiera estoy segura de que sea una cuestión de autocontención (un poco sí). Es más un: oye, cuando hablamos de la IA, además del miedo a que nos quite el trabajo y a volvernos idiotas, ¿podemos añadirle también esto? ¿Puedo buscar esto en Google en vez de en ChatGPT y gastar los kg de CO2 que ya estaba gastando antes en vez del triple? ¿Puedo a lo mejor explorar este tema en un cuaderno, traspasar mi inseguridad y atreverme a ver qué opino yo al respecto, en vez de entregarme a la omnisciencia de este ente cibernético? ¿Puedo escribir mis propios mensajes de Whatsapp?
 
-Y, más allá, supongo que lo que estoy diciendo es: si nadie va a ponernos freno, ¿cómo nos repartimos esto? ¿cómo nos repartimos esta barra libre de recursos planetarios, entre quienes estamos ahora, y entre quienes van a llegar ya a la sobremesa?
+[
+![Old Man Yells at Cloud | Know Your Meme](https://substack-post-media.s3.amazonaws.com/public/images/d5013ebe-a368-4b3a-a4a1-3fc6e7d9893c_474x266.jpeg)
+
+](https://substackcdn.com/image/fetch/$s_!7tLk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5013ebe-a368-4b3a-a4a1-3fc6e7d9893c_474x266.jpeg)Y, más allá, supongo que lo que estoy diciendo es: si nadie va a ponernos freno, ¿cómo nos repartimos esto? ¿cómo nos repartimos esta barra libre de recursos planetarios, entre quienes estamos ahora, y entre quienes van a llegar ya a la sobremesa?
 
 ¿Podemos ponernos de acuerdo sin que nos lo tenga que decir OpenAI?
 

@@ -2,7 +2,7 @@
 title: Audiovisual
 cssclasses: [wide-page]
 ---
-Vídeos o podcasts que tienen que ver conmigo de alguna manera.
+Vídeos o radio que tienen que ver conmigo de alguna manera.
 ---
 
 | Año | Título | Formato | Canal/Evento |

@@ -355,7 +355,7 @@ a {
 }
 
 // --- Callout de nota editorial ---
-.callout[data-callout="nota"] {
+.callout.nota {
   background-color: transparent;
   border: none;
   border-left: 2px solid var(--gray);

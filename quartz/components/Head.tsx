@@ -97,11 +97,11 @@ export default (() => {
             return resource
           }
         })}
-      <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{`"token`": `"f43cc16ebe6c4661a871f8a1169ad8ab`"}"></script>
       </head>
     )
   }
 
   return Head
 }) satisfies QuartzComponentConstructor
+
 

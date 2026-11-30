@@ -376,8 +376,15 @@ a {
       margin-bottom: 0.3rem;
     }
   }
-// --- Página ancha ---
+  // --- Página ancha para índices ---
+.wide-page {
+  .page-header,
+  .page-content {
+    max-width: 900px;
+  }
+  // --- Página ancha ---
 article.wide-page {
   max-width: 900px !important;
+}
 }
 }

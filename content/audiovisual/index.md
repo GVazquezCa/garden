@@ -1,10 +1,9 @@
 ---
 title: Audiovisual
-cssclasses: [wide-page]
 ---
 Vídeos o podcasts que tienen que ver conmigo de alguna manera.
 ---
-
+<div style="font-size: 0.9rem; max-width: 100%;">
 | Año | Título | Formato | Canal/Evento |
 |-----|--------|---------|-------|
 | 2025 | [The right to participate: from community to legal tools in commonlands governance](right-to-participate) | Vídeo | Fundación Entretantos |
@@ -25,3 +24,5 @@ Vídeos o podcasts que tienen que ver conmigo de alguna manera.
 | 2017 | [Entrevista sobre Monsanto y Bayer](monsanto-bayer-galaxia-verde) | Vídeo | Galaxia Verde |
 | 2016 | [Transgénicos y sus efectos sobre el medio ambiente](transgenicos-semana-sin-pesticidas) | Vídeo | Semana sin pesticidas |
 | 2016 | [Transgénicos, pros y contras](transgenicos-carne-cruda) | Audio | Carne Cruda |
+
+</div>

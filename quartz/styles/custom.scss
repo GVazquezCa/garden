@@ -382,9 +382,12 @@ a {
   .page-content {
     max-width: 900px;
   }
-  // --- Página ancha ---
 article.wide-page {
   max-width: 900px !important;
+  
+  & > * {
+    max-width: none !important;
+  }
 }
 }
 }

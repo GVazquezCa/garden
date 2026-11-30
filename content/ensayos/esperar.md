@@ -7,8 +7,7 @@ Vivo en un pueblo que no va a salir en las noticias, porque la situación no es 
 
 Hace un par de días, hablando con mi padre, le decía “a ver, si llueve normal…”: a los de Santander nos gusta jactarnos de que llevamos mejor la lluvia que el resto, que llevamos mejor la humedad que el resto.
 
-¡Gracias por leer Está todo bien.! Suscríbete gratis para recibir nuevos posts y apoyar mi trabajo.
-
+¡Gracias por leer Está todo bien.! 
 La app de bandos del Ayuntamiento va informando fielmente de los avances, enviando pdfs sobre la situación del río, invitando a la cautela en niveles crecientes. Al principio, a quitar las macetas de las ventanas; después, a sacar el ganado de las zonas cercanas al río; a no pasar por determinados caminos y carreteras por precaución. Todo parece de un nivel de alarma simplemente previsor, precisamente porque no queremos ser los que salgan en las noticias.
 
 Ayer, el bando pedía a los tres barrios más cercanos al río que estuvieran preparados por si hubiera que evacuar. Que tuvieran una mochila preparada y una casa a la que acudir en el pueblo.
@@ -17,9 +16,7 @@ Los coches siguen circulando por la calle, el estanco sigue abierto. En el bar d
 
 Al ir al súper, ayer, la calle era un río que iba a parar al mar, que eran las huertas. Había un cordón rojo que cortaba, un “todo está bajo control”, y gente con katiuskas comentando la jugada.
 
-[
-
-](https://substackcdn.com/image/fetch/$s_!ib6F!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F19206b3c-7abd-4732-bc3d-f6d32ff964f5_1280x964.jpeg)*Antes todo esto era campo*
+*Antes todo esto era campo*
 
 Trabajando – a distancia – por la mañana, tuve que parar una videollamada porque se fue la luz, y otra porque me estaba entrando agua por las ventanas (mi pobre casa es una señora mayor). No llueve lo suficiente como para cogerme… ¿qué? ¿Una baja climática?
 

@@ -7,9 +7,7 @@ date: 2025-05-05
 
 *Estoy recopilando/traduciendo textos antiguos. Este es de 2019, y el original está [aquí](https://ctxt.es/es/20190619/Firmas/26815/donella-meadows-dinamica-de-sistemas-acciones-individuales-ecofeminismo-gabriela-vazquez.htm).*
 
-[
-
-](https://substackcdn.com/image/fetch/$s_!2SU4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F542b54da-bb61-4313-8c24-37742ccf895b_800x533.jpeg)Rommel Diaz /Pixabay
+Rommel Diaz /Pixabay
 
 Lo hemos oído mil veces, “¿pero yo sola qué voy a hacer?”, “es que la gente…”, todo eso. Sabemos que nuestros retos más importantes no dependen de procesos lineales, mecánicos – pulsas el interruptor y se enciende la bombilla – sino que están inmersos en una maraña de hilos interconectados a los que da vértigo mirar. La economía, los ecosistemas, las relaciones de un barrio son sistemas complejos en los que tirar de un hilo hace que se muevan todos los demás. Así que nos movemos a ciegas por la maraña, haciendo en cada momento lo que la intuición nos dice, y rezando porque el resultado de todas estas intuiciones nos lleve a buen puerto. Y, la verdad, en la mayoría de los casos esto es seguramente lo máximo a lo que podemos aspirar.
 

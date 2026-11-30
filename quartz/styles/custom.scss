@@ -1,6 +1,6 @@
 @use "./base.scss";
 
-// ─── Fondo crema uniforme ───────────────────────────────
+// --- Fondo crema uniforme ---
 body,
 .page,
 .center,
@@ -9,14 +9,14 @@ body,
   background-color: #f6f5f1 !important;
 }
 
-// ─── Texto base ────────────────────────────────────────
+// --- Texto base ---
 body {
   color: #353534;
   text-rendering: optimizeSpeed;
   line-height: 2 !important;
 }
 
-// ─── Tipografía fluida ──────────────────────────────────
+// --- Tipografía fluida ---
 article,
 .page-content {
   font-size: clamp(1.25rem, 1.2rem + 0.25vw, 1.375rem);
@@ -24,14 +24,24 @@ article,
   max-width: 700px;
 }
 
-// ─── Párrafos ───────────────────────────────────────────
+// --- Párrafos ---
 p {
   margin-bottom: 33px;
   margin-top: 0;
   line-height: 2 !important;
 }
 
-// ─── Primera letra grande (drop cap) ───────────────────
+tbody, li, p {
+  line-height: 2 !important;
+}
+
+article p,
+article li,
+article tbody {
+  line-height: 44px !important;
+}
+
+// --- Primera letra grande (drop cap) ---
 article > p:first-of-type::first-letter {
   font-size: 3.8em;
   font-weight: 600;
@@ -42,7 +52,7 @@ article > p:first-of-type::first-letter {
   color: #353534;
 }
 
-// ─── H1 — serif grande ─────────────────────────────────
+// --- H1 ---
 h1 {
   font-size: clamp(2.93rem, 2.5rem + 2vw, 3.5rem);
   font-weight: 600;
@@ -52,7 +62,7 @@ h1 {
   color: #353534;
 }
 
-// ─── H2 — serif medio ──────────────────────────────────
+// --- H2 ---
 h2 {
   font-size: clamp(1.5625rem, 1.4rem + 0.8vw, 1.875rem);
   font-weight: 600;
@@ -62,7 +72,7 @@ h2 {
   color: #353534;
 }
 
-// ─── H3 — sans-serif ligera ────────────────────────────
+// --- H3 ---
 h3 {
   font-family: "Lato", sans-serif;
   font-size: clamp(1.25rem, 1.1rem + 0.7vw, 1.375rem);
@@ -73,7 +83,7 @@ h3 {
   color: #4a4a46;
 }
 
-// ─── Blockquote ────────────────────────────────────────
+// --- Blockquote ---
 blockquote {
   font-size: clamp(1.5rem, 1.3rem + 0.9vw, 2.25rem);
   line-height: 1.4;
@@ -93,7 +103,7 @@ blockquote {
   padding-bottom: 33px;
 }
 
-// ─── Línea separadora naranja (---) ────────────────────
+// --- Línea separadora (---) ---
 hr {
   border: none;
   height: 3px;
@@ -103,7 +113,7 @@ hr {
   border-radius: 2px;
 }
 
-// ─── Viñetas personalizadas ─────────────────────────────
+// --- Viñetas personalizadas ---
 ul li {
   list-style: none;
   padding-left: 1.2em;
@@ -117,14 +127,14 @@ ul li {
   }
 }
 
-// ─── Excluir flechas en tags y navegación ──────────────
+// --- Excluir flechas en tags y navegación ---
 .tags li::before,
 .tag-container li::before,
 nav li::before {
   content: none !important;
 }
 
-// ─── Tags — sin # ni flechas, en granate ───────────────
+// --- Tags ---
 .tags ul,
 .tag-container ul {
   display: flex;
@@ -157,12 +167,12 @@ nav li::before {
   }
 }
 
-// ─── Ocultar ContentMeta (fecha y tiempo de lectura) ───
+// --- Ocultar ContentMeta ---
 .content-meta {
   display: none !important;
 }
 
-// ─── Enlaces ────────────────────────────────────────────
+// --- Enlaces ---
 a {
   color: #960462;
   text-decoration: none;
@@ -173,7 +183,7 @@ a {
   }
 }
 
-// ─── Nombre del sitio en oscuro ─────────────────────────
+// --- Nombre del sitio ---
 .page-title a {
   color: #353534;
 
@@ -182,46 +192,35 @@ a {
   }
 }
 
-// ─── Barra lateral ──────────────────────────────────────
+// --- Barra lateral ---
 .left.sidebar {
   padding-top: 3rem;
   padding-right: 1.5rem;
 }
 
-// ─── Nombre del sitio ───────────────────────────────────
 .page-title {
   font-size: 1.2rem;
   font-weight: 600;
   letter-spacing: -0.01em;
 }
 
-// ─── Ancho general ──────────────────────────────────────
+// --- Ancho general ---
 .center {
   max-width: 820px;
 }
 
-// ─── Padding superior del contenido ─────────────────────
+// --- Padding superior del contenido ---
 .popover-hint {
   padding-top: 2.5rem;
 }
 
-// ─── Sidebar izquierda no pegajosa ─────────────────────
+// --- Sidebar izquierda no pegajosa ---
 .left {
   position: relative !important;
   align-self: flex-start !important;
 }
 
-tbody, li, p {
-  line-height: 2 !important;
-}
-
-article p,
-article li,
-article tbody {
-  line-height: 44px !important;
-}
-
-// ─── NoteHeader ─────────────────────────────────────────
+// --- NoteHeader ---
 .note-header {
   margin-bottom: 0;
 }
@@ -268,7 +267,7 @@ article tbody {
   margin-bottom: 2.5rem;
 }
 
-// ─── Menú de navegación ─────────────────────────────────
+// --- Menú de navegación ---
 .nav-menu {
   display: flex;
   gap: 2rem;
@@ -290,7 +289,9 @@ article tbody {
   .nav-active {
     color: #353534 !important;
   }
-  // ─── Garden Home ────────────────────────────────────────
+}
+
+// --- Garden Home ---
 .garden-intro {
   margin-bottom: 3rem;
 }
@@ -309,11 +310,11 @@ article tbody {
   margin-bottom: 0;
 }
 
-.garden-columnas { 
-  display: grid !important; 
-  grid-template-columns: 1fr 1fr !important; 
-  gap: 3rem; }
-
+.garden-columnas {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 3rem;
+}
 
 .garden-col-titulo {
   font-family: "Lato", sans-serif;
@@ -352,16 +353,8 @@ article tbody {
   font-style: italic;
   font-size: 0.9rem;
 }
-.wide-page article, .wide-page .page-content {
-  font-size: 1rem !important;
-  max-width: 960px !important;
-}
-.wide-page article > p:first-of-type::first-letter {
-  font-size: 1rem !important;
-  font-weight: normal !important;
-  float: none !important;
-  margin: 0 !important;
-}
+
+// --- Callout de nota editorial ---
 .callout[data-callout="nota"] {
   background-color: transparent;
   border: none;
@@ -383,5 +376,4 @@ article tbody {
       margin-bottom: 0.3rem;
     }
   }
-}
 }

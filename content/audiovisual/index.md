@@ -1,5 +1,6 @@
 ---
 title: Audiovisual
+cssclasses: [index-tabla]
 ---
 Vídeos o podcasts que tienen que ver conmigo de alguna manera.
 ---

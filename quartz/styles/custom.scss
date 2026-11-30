@@ -367,19 +367,20 @@ article tbody {
   border: none;
   border-left: 2px solid var(--gray);
   border-radius: 0;
-  padding: 0.5rem 1rem;
+  padding: 0.4rem 1rem;
   margin-bottom: 1.5rem;
 
   .callout-title {
-    display: none; // ocultar el título "nota"
+    display: none;
   }
 
   .callout-content {
-    font-size: 0.85em;
+    font-size: 0.75em;
     color: var(--darkgray);
-    
+    line-height: 1.5;
+
     p {
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.3rem;
     }
   }
 }

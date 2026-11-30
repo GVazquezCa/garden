@@ -15,11 +15,8 @@ Los coches siguen circulando por la calle, el estanco sigue abierto. En el bar d
 
 Al ir al súper, ayer, la calle era un río que iba a parar al mar, que eran las huertas. Había un cordón rojo que cortaba, un “todo está bajo control”, y gente con katiuskas comentando la jugada.
 
-[
-
 ![](https://substack-post-media.s3.amazonaws.com/public/images/19206b3c-7abd-4732-bc3d-f6d32ff964f5_1280x964.jpeg)
-
-]*Antes todo esto era campo*
+*Antes todo esto era campo*
 
 Trabajando – a distancia – por la mañana, tuve que parar una videollamada porque se fue la luz, y otra porque me estaba entrando agua por las ventanas (mi pobre casa es una señora mayor). No llueve lo suficiente como para cogerme… ¿qué? ¿Una baja climática?
 

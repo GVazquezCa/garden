@@ -8,11 +8,7 @@ date: 2025-05-02
 >
 > *Estoy recopilando y traduciendo artículos antiguos. Este es de 2020 (no era el primero) y demuestra que mi crush con Donella ya va para varios años, y no me escondo. Es es una especie de introducción con enlaces a sus vídeos más importantes. La amo. El original está [aquí](https://www.elsaltodiario.com/saltamontes/donella-es-una-de-las-nuestras). *
 
-[
-
 ![](https://substack-post-media.s3.amazonaws.com/public/images/95c304ed-c1c5-46d3-bbda-531030cff6c6_800x424.jpeg)
-
-]
 
 Donella Meadows fue una científica especializada en dinámica de sistemas complejos, todos estos sistemas –la economía, un bosque, un grupo humano– en los que los elementos están interconectados entre sí como una maraña, no como una línea de montaje. Lo que más le gustaba a Donella, a la que al parecer todo el mundo llamaba Dana, era ir por la vida identificando relaciones, bucles de realimentación y cosas por el estilo.
 

@@ -8,11 +8,8 @@ date: 2025-05-02
 >
 > *Estoy recopilando y traduciendo algunos artículos antiguos que he escrito en años anteriores. Este es de 2019, así que han pasado muchas cosas desde entonces. Escribí este artículo en apoyo al caso de los repobladores de Fraguas: finalmente no fueron a la cárcel, pero tuvieron que abandonar el lugar y pagar parte de su “restauración”. Me temo que este no es un caso único y que ocurrirá más veces, así que creo que este artículo podrá seguir resultando útil en el futuro. El original está [aquí](https://www.elsaltodiario.com/saltamontes/fraguas-a-la-carcel-por-revivir-un-pueblo-dinamitado).*
 
-[
-
 ![](https://substack-post-media.s3.amazonaws.com/public/images/97f961ae-635f-4559-a606-c57bb9f46c2f_1500x1113.jpeg)
-
-]Cada vez somos más conscientes de lo preocupante de la situación ambiental en la que nos encontramos a nivel global, y de lo urgente de actuar para ponerle freno. Sin embargo, arrastramos una mentalidad, una burocracia y unos objetivos colectivos que son herederos de la época del “progreso a toda costa”, y que nos llevan a situaciones tan absurdas como esta: cuando surge una minoría de personas dispuestas a apostar su comodidad, su tiempo y su esfuerzo en iniciativas que avanzan en la dirección que necesitamos, en lugar de darles apoyo – o, por lo menos, dejarles en paz y ver adónde llegan – se les encierra, se les arruina y se les aplasta para que sirvan como ejemplo a los siguientes.
+Cada vez somos más conscientes de lo preocupante de la situación ambiental en la que nos encontramos a nivel global, y de lo urgente de actuar para ponerle freno. Sin embargo, arrastramos una mentalidad, una burocracia y unos objetivos colectivos que son herederos de la época del “progreso a toda costa”, y que nos llevan a situaciones tan absurdas como esta: cuando surge una minoría de personas dispuestas a apostar su comodidad, su tiempo y su esfuerzo en iniciativas que avanzan en la dirección que necesitamos, en lugar de darles apoyo – o, por lo menos, dejarles en paz y ver adónde llegan – se les encierra, se les arruina y se les aplasta para que sirvan como ejemplo a los siguientes.
 
 Fraguas era un pequeño pueblo como otros tantos, en la provincia de Guadalajara, cuyos habitantes fueron obligados a emigrar durante el franquismo: no fue uno de esos casos en los que la gente se iba marchando buscando otro tipo de vida en la ciudad, sino una expropiación forzosa con el propósito de convertir toda la zona en una plantación de pinos.
 

@@ -20,11 +20,13 @@ export default (() => {
     return (
       <div class="garden-home">
         <div class="garden-intro">
-          <h2 class="garden-titulo">El jardín</h2>
+          <h2 class="garden-titulo">Este es mi jardín</h2>
           <p class="garden-descripcion">
             Un jardín digital (¿o un huerto?) es una colección de notas, ideas y ensayos
             inacabados que van creciendo con el tiempo, dentro de la filosofía del{" "}
-            <em>Aprender en público</em>.
+            <em>Aprender en público</em>. Esta es una forma de decir que este es el sitio donde voy poniendo mis movidas, mis jardines,
+            pero que todo está inacabado y lo iré editando, podando, con el tiempo.{" "}
+            <a href="https://www.psicologogestalt.es/la-terapia-gestalt-a-traves-de-un-poema/">Si os gusta, será maravilloso. Si no, no tendrá remedio.</a>
           </p>
         </div>
         <div class="garden-columnas" style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
@@ -36,6 +38,7 @@ export default (() => {
                 <li><a href={`/${f.slug}`}>{f.frontmatter?.title ?? f.slug}</a></li>
               ))}
             </ul>
+            <a href="/ensayos" class="garden-ver-mas">Ver más →</a>
           </div>
           <div class="garden-col">
             <a href="/notas" class="garden-col-titulo">Notas →</a>
@@ -45,6 +48,7 @@ export default (() => {
                 <li><a href={`/${f.slug}`}>{f.frontmatter?.title ?? f.slug}</a></li>
               ))}
             </ul>
+            <a href="/notas" class="garden-ver-mas">Ver más →</a>
           </div>
           <div class="garden-col">
             <a href="/audiovisual" class="garden-col-titulo">Audiovisual →</a>
@@ -54,6 +58,7 @@ export default (() => {
                 <li><a href={`/${f.slug}`}>{f.frontmatter?.title ?? f.slug}</a></li>
               ))}
             </ul>
+            <a href="/audiovisual" class="garden-ver-mas">Ver más →</a>
           </div>
           <div class="garden-col">
             <a href="/inputs" class="garden-col-titulo">Inputs →</a>

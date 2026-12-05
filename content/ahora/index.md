@@ -3,7 +3,7 @@ title: Ahora
 ---
 Una página que actualizo de vez en cuando con lo que voy haciendo
 
-Noviembre de 2026
+##Noviembre de 2026
 
 Este mes he tenido más horas de coche y tren de las que querría, pero que me han llevado a sitios en los que quería estar. Me he atrevido a mostrarme un poco más al mundo y, de momento, el mundo no ha devuelto los mordiscos que temía. He empezado a pintar con pasteles y disfrutar de los colores. 
 

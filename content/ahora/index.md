@@ -28,7 +28,7 @@ En el Blablacar de vuelta vine hablando con una chica a la que le interesó que 
 
 <iframe width="100%" height="400" src="https://drive.google.com/file/d/1yOmhyRmLTwiD_2SO3Ors1NzQYwYsbLRY/preview" frameborder="0" allowfullscreen></iframe>
 
-![](./momo2.jpg)
+<img src="./momo2.jpg" style="max-width: 48%; width: 48%;">
 
 En el pueblo, quedé con Alicia, la persona que más sabe de fotografía por aquí, para pasear juntas y que me enseñase a usar mi cámara. Fotografiamos paisajes, las aceitunas que ya están a puntito, las flores que quedan aunque avance el frío. Hablamos de cómo, igual que con la pintura, el aprendizaje no va de la técnica sino de entrenar la mirada: si no hubiera ido con la cámara no me habría dado cuenta de que aquí, y no solo en el norte, también hay setas. Me viene bien tener hobbies que me ayuden a parar y mirar, porque mi tendencia (que me viene bien para otras cosas) es pasar volando. No subo las fotos porque aún no las he pasado al ordenador, pero vamos, que son la fotos de alguien que usa la cámara casi por primera vez.
 

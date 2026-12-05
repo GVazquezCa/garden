@@ -7,4 +7,4 @@ date: 2022-03-30
 
 Mi intervención empieza en torno al minuto 40, aunque la intervención de Brieva es para no perdérsela.
 
-Esta charla está relacionada con el proyecto del Disco de Momo, del que próximamente habrá más información en esta web.
+Esta charla está relacionada con el proyecto del Disco de Momo, del que hablo más en [este texto.](/ensayos/la-historia-del-disco-de-momo)

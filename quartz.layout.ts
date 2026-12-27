@@ -1,5 +1,6 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
+import PostMeta from "./quartz/components/PostMeta"
 
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
@@ -17,20 +18,24 @@ export const sharedPageComponents: SharedLayout = {
 
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
-  Component.ArticleTitle(),
-  Component.ConditionalRender({
-    component: Component.GardenHome(),
-    condition: (page) => page.fileData.slug === "index",
-  }),
-  Component.ConditionalRender({
-    component: Component.NoteHeader(),
-    condition: (page) => page.fileData.slug !== "index",
-  }),
-  Component.ConditionalRender({
-    component: Component.NoteFechas(),
-    condition: (page) => page.fileData.slug !== "index",
-  }),
-],
+    Component.ArticleTitle(),
+    Component.ConditionalRender({
+      component: Component.GardenHome(),
+      condition: (page) => page.fileData.slug === "index",
+    }),
+    Component.ConditionalRender({
+      component: Component.NoteHeader(),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
+    Component.ConditionalRender({
+      component: PostMeta(),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
+    Component.ConditionalRender({
+      component: Component.NoteFechas(),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
+  ],
   left: [
     Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),

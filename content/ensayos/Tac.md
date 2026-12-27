@@ -3,6 +3,8 @@ title: Tac
 date: 2026-12-05
 tipo: ensayo
 estado: perenne
+publicadoEn: 15-15-15
+publicadoEnUrl: https://www.15-15-15.org/webzine/2026/12/21/tac/
 tags:
   - colapso
   - comunidad

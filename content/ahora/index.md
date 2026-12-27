@@ -21,6 +21,7 @@ En la tercera semana volví a ir a Cataluña, esta vez a Olot, al encuentro Sent
 Hablé de nuestros aprendizajes en Somos Comuneras para combinar lo que llamamos "las ocupadas" (mujeres que están en el día a día de los comunales) con "las preocupadas" (mujeres que nos acercamos al tema porque nos conecta con ciertos anhelos de comunidad, que vehiculamos indirectamente a través de los comunales), y de cómo es necesario que las preocupadas tengamos cuidado para ser de ayuda en vez de atascarnos en la proyección, o en la fantasía por la fantasía. Necesitamos fantasías que sirvan como combustible para avanzar.
 
 <iframe width="100%" height="400" src="https://www.youtube.com/embed/a5WwwrvSGPI" frameborder="0" allowfullscreen></iframe>
+
 La lista con todos los vídeos del día está [aquí](https://www.youtube.com/playlist?list=PLVtUSwRiC84U).
 
 También de cómo (y esto lo desarrollaré en un texto pronto, porque es una idea que tengo rondando) lo que tradicionalmente ha sido un "caldo comunitario" del que todo el mundo podía nutrirse y en el que flotábamos como albondiguillas, se ha ido secando, a costa de que las albondiguillas nos hayamos hinchado (algunas MUCHO más que otras). De cómo en ese proceso hemos ganado comodidad pero hemos perdido sentido, significado, y a menudo lo echamos de menos. La comodidad no nos hace felices, pero recuperar ese significado es un proceso marcadamente incómodo. Lo cual dificulta bastante, en mi opinión, que pueda haber una "recomunalización" de nada.

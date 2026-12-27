@@ -5,10 +5,6 @@ tipo: ensayo
 estado: perenne
 publicadoEn: El Salto
 publicadoEnUrl: https://www.elsaltodiario.com/saltamontes/miedo-del-fin-tiempos
-tags:
-  - colapso
-  - emociones
-  - fascismo
 draft: false
 ---
 

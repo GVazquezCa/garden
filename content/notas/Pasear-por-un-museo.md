@@ -4,10 +4,6 @@ date: 2026-11-09
 descripcion: No hace falta entender todo todo el rato
 tipo: ensayo
 estado: brote
-tags:
-  - museos
-  - ensayo
-  - atención
 draft: false
 ---
 

@@ -3,10 +3,6 @@ title: La ciénaga intermedia
 date: 2026-11-13
 tipo: reflexion
 estado: brote
-tags:
-  - aprendizaje
-  - perfeccionismo
-  - pintura
 draft: false
 ---
 

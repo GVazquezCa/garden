@@ -35,7 +35,7 @@ He conocido a mucha gente desde entonces que me dice que le motiva mucho esta ca
 
 Pero el subidón de que existiera me hizo querer seguir, claro, con las canciones de Momo. Pasó un tiempo. En ese primer paseo, Serli y yo habíamos tenido otra intuición, una imagen más bien, con el título del primer capítulo, "Una ciudad grande y una niña pequeña". Y la imagen era "La Otra cantando suavecito en un anfiteatro". Lo del anfiteatro cuadra, porque Momo vive en las ruinas de uno. La Otra, Isa, era amiga de un amigo, le gustó la idea y quedamos con ella en San Isidro. No recuerdo si ya no teníamos La Ingobernable, ni si ya había Covid y por eso había que estar al aire libre. Pero le contamos nuestras ideas y ella escuchó con atención. Creo que Isa habría sido una ejecutiva agresiva increíble si la hubiese fichado el mal, pero afortunadamente se dedicó a la canción protesta: es todo dirección, acción, eficiencia. Estaba en medio de hacer su disco pero nos propuso una letra a la que no le cambiamos prácticamente nada, una música increíble. Se puso por su cuenta en contacto con Roberto, de Rupatrupa, para cantarla juntos (que yo había fantaseado con pedirle a Rupatrupa otro capítulo pero no habría sabido ni por dónde escribirles). Lo del anfiteatro no pudo ser pero nos fuimos a grabar el vídeo a La Pedriza. 
 
-<iframe width="100%" height="400" src="https://youtu.be/gbB6SJMTtBE?si=9CwU8fQ3Xo_E9f3y" frameborder="0" allowfullscreen></iframe>
+<iframe width="100%" height="400" src="https://www.youtube.com/watch?v=gbB6SJMTtBE" frameborder="0" allowfullscreen></iframe>
 
 Las voces de Isa y Roberto hacen el mejor contraste posible. Sentí cómo la canción se me iba de entre los dedos hacia el mundo, donde yo quería que estuviera, y le perdí la pista.
 

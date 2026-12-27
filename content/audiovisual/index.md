@@ -1,6 +1,7 @@
 ---
 title: Audiovisual
-cssclasses: [wide-page]
+cssclasses: [wide-page, sin-lista]
+
 ---
 Vídeos o radio que tienen que ver conmigo de alguna manera.
 

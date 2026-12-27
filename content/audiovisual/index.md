@@ -6,6 +6,7 @@ Vídeos o radio que tienen que ver conmigo de alguna manera.
 
 | Año | Título | Canal/Evento |
 |-----|--------|-------|
+| 2026 | [III Congrés “Sentit Comunal](sentit-comunal-olot) | Fundació Emprius |
 | 2025 | [The right to participate: from community to legal tools in commonlands governance](right-to-participate) | Fundación Entretantos |
 | 2024 | ["La solución no pasa por consumir más"](solucion-consumir-menos) | El Eco – Los 40 |
 | 2024 | [El oligopolio del territorio](oligopolio-territorio) | Amigas de la Tierra |
@@ -23,4 +24,4 @@ Vídeos o radio que tienen que ver conmigo de alguna manera.
 | 2018 | [Presentación de *La Cuarta Revolución Industrial desde una mirada ecosocial*](cuarta-revolucion-industrial) | ECOoo |
 | 2017 | [Entrevista sobre Monsanto y Bayer](monsanto-bayer-galaxia-verde) | Galaxia Verde |
 | 2016 | [Transgénicos y sus efectos sobre el medio ambiente](transgenicos-semana-sin-pesticidas) | Semana sin pesticidas |
-| 2016 | [Transgénicos, pros y contras](transgenicos-carne-cruda) | Carne
+| 2016 | [Transgénicos, pros y contras](transgenicos-carne-cruda) | Carne cruda

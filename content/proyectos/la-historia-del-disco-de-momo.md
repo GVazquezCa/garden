@@ -3,15 +3,12 @@ title: La historia del disco de Momo
 date: 2026-12-01
 tipo: ensayo
 estado: brote
-tags:
-  - Momo
-  - música
 draft: false
 ---
 
-Las cosas en 2018 eran muy diferentes a como son ahora. Y sin embargo pensábamos (yo al menos) que todo estaba fatal y nadie era realmente consciente, a una profundidad relevante, durante el tiempo suficiente, como para hacer algo. Yo la primera. Mi vida giraba alrededor del Centro Social Okupado La Ingobernable, un palacio comunal en el centro de Madrid que se sentía como un oasis donde el mundo funcionaba como queríamos. Entre otras cosas, en la Ingobernable se estaba cocinando una parte del movimiento feminista de la ciudad (que en 2018 lo estaba megapetando) y una parte de la incipiente juventud climática, con Greta todavía adolescente. 
+Las cosas en 2018 eran muy diferentes a como son ahora. Y sin embargo pensábamos (yo al menos) que todo estaba fatal y nadie era realmente consciente, a una profundidad relevante, durante el tiempo suficiente, como para hacer algo. Yo la primera. Mi vida giraba alrededor del Centro Social Okupado La Ingobernable, un palacio comunal en el centro de Madrid que se sentía como un oasis donde el mundo funcionaba como queríamos. Entre otras cosas, en la Ingobernable se estaba cocinando una parte del movimiento feminista de la ciudad (que en 2018 lo estaba megapetando) y una parte de la incipiente juventud climática, con Greta todavía adolescente.
 
-En aquel momento el feminismo estaba infiltrando el sentido comun, de formas que (posterior manosfera incluida) vinieron para quedarse. Esto se veía, entre otras cosas, en las canciones, que de alguna manera pasaron a reflejar otros "supuestos de base", otro paradigma que reflejaba y nutría este nuevo sentido común. Y eso quería yo que pasase con el ecologismo. 
+En aquel momento el feminismo estaba infiltrando el sentido comun, de formas que (posterior manosfera incluida) vinieron para quedarse. Esto se veía, entre otras cosas, en las canciones, que de alguna manera pasaron a reflejar otros "supuestos de base", otro paradigma que reflejaba y nutría este nuevo sentido común. Y eso quería yo que pasase con el ecologismo.
 
 Quienes mejor conocían/conocíamos los datos sabíamos hacer informes que podían entretener la mente, pero son las profundidades de calado suceden más abajo, donde el núcleo cambia, y quienes llegan ahí son las artistas. Así que pensé, ¿cómo podriamos mezclar a la gente que hace informes con la gente que hace temazos?
 
@@ -23,7 +20,7 @@ Cuando descubrí esto me invadió una eufora incontenible y llamé a mi amiga Se
 
 Le leí los títulos en alto, y cuando llegamos a "Mucho miedo y más valor" (cap. 17), nos miramos y dijimos a la vez "¡Tremenda Jauría!". Esta es la cosa con el disco de Momo: igual que en el capítulo en el que Momo sigue a Casiopea y para llegar adonde tienen que llegar necesitan andar más despacio, o hacia atrás, en un barrio del que no conocen las calles, lo mismo sucede con este disco. La toma de decisiones y los tiempos en que funcionan, simplemente, no son lineales. Cuando aparece la decisión por la que quiero tirar, me parte un rayo. Este fue el primero.
 
-(Por cierto, que toda esta pedrada del tiempo no lineal la he contado de otra manera a partir del min. 40 de [este vídeo](/audiovisual/futuros-esperanzadores-momo), gracias a que un día se la conté a Kois y él consideró que debería contársela a más gente).
+(Por cierto, que toda esta pedrada del tiempo no lineal la he contado de otra manera a partir del min. 40 de este vídeo, gracias a que un día se la conté a Kois y él consideró que debería contársela a más gente).
 
 Juntar a la gente de Tremenda Jauría con activistas de Ecologistas fue fácil, porque como he dicho teníamos un palacio y todo el mundo estaba allí todo e rato. Pedimos una sala y nos juntamos como diez personas, y los ecologistas tratamos de contarles a los músicos las ideas que nos sugería el título: Mucho miedo y más valor. Ellas lo entendieron rápido. Realmente refleja muy bien cómo estábamos hace ocho años. Compusimos juntas una letra. Se llevaron las ideas y nos propusieron una música. Al principio era muy hippie, era "lo que piensas que va a querer un grupo ecologista", muy como si le pides a Youtube "sonidos del bosque para dormir profundamente" (¿de aquella ya se hacía eso?). Les dijimos que no, por favor, que hicieran una canción de las suyas. Y esa fue la buena.
 
@@ -33,9 +30,9 @@ El día que quedamos para grabar era un domingo prontísimo por la mañana, y me
 
 He conocido a mucha gente desde entonces que me dice que le motiva mucho esta canción, y Dios les bendiga porque yo no puedo escucharla.
 
-Pero el subidón de que existiera me hizo querer seguir, claro, con las canciones de Momo. Pasó un tiempo. En ese primer paseo, Serli y yo habíamos tenido otra intuición, una imagen más bien, con el título del primer capítulo, "Una ciudad grande y una niña pequeña". Y la imagen era "La Otra cantando suavecito en un anfiteatro". Lo del anfiteatro cuadra, porque Momo vive en las ruinas de uno. La Otra, Isa, era amiga de un amigo, le gustó la idea y quedamos con ella en San Isidro. No recuerdo si ya no teníamos La Ingobernable, ni si ya había Covid y por eso había que estar al aire libre. Pero le contamos nuestras ideas y ella escuchó con atención. Creo que Isa habría sido una ejecutiva agresiva increíble si la hubiese fichado el mal, pero afortunadamente se dedicó a la canción protesta: es todo dirección, acción, eficiencia. Estaba en medio de hacer su disco pero nos propuso una letra a la que no le cambiamos prácticamente nada, una música increíble. Se puso por su cuenta en contacto con Roberto, de Rupatrupa, para cantarla juntos (que yo había fantaseado con pedirle a Rupatrupa otro capítulo pero no habría sabido ni por dónde escribirles). Lo del anfiteatro no pudo ser pero nos fuimos a grabar el vídeo a La Pedriza. 
+Pero el subidón de que existiera me hizo querer seguir, claro, con las canciones de Momo. Pasó un tiempo. En ese primer paseo, Serli y yo habíamos tenido otra intuición, una imagen más bien, con el título del primer capítulo, "Una ciudad grande y una niña pequeña". Y la imagen era "La Otra cantando suavecito en un anfiteatro". Lo del anfiteatro cuadra, porque Momo vive en las ruinas de uno. La Otra, Isa, era amiga de un amigo, le gustó la idea y quedamos con ella en San Isidro. No recuerdo si ya no teníamos La Ingobernable, ni si ya había Covid y por eso había que estar al aire libre. Pero le contamos nuestras ideas y ella escuchó con atención. Creo que Isa habría sido una ejecutiva agresiva increíble si la hubiese fichado el mal, pero afortunadamente se dedicó a la canción protesta: es todo dirección, acción, eficiencia. Estaba en medio de hacer su disco pero nos propuso una letra a la que no le cambiamos prácticamente nada, una música increíble. Se puso por su cuenta en contacto con Roberto, de Rupatrupa, para cantarla juntos (que yo había fantaseado con pedirle a Rupatrupa otro capítulo pero no habría sabido ni por dónde escribirles). Lo del anfiteatro no pudo ser pero nos fuimos a grabar el vídeo a La Pedriza.
 
-<iframe width="100%" height="400" src="https://www.youtube.com/watch?v=gbB6SJMTtBE" frameborder="0" allowfullscreen></iframe>
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/gbB6SJMTtBE" frameborder="0" allowfullscreen></iframe>
 
 Las voces de Isa y Roberto hacen el mejor contraste posible. Sentí cómo la canción se me iba de entre los dedos hacia el mundo, donde yo quería que estuviera, y le perdí la pista.
 
@@ -45,11 +42,11 @@ En esta época yo le hablaba a mucha gente del disco de Momo, y había muchas of
 
 Como he dicho, la historia de este proyecto no es lineal, y los capítulos no van en orden, así que nunca sé cuál va a ser el siguiente capítulo ni el siguiente estilo. Me dijo, "me estoy imaginando un vals", y le dije "hazlo". Parece ser que los músicos se enredan entre ellos, y el día que grabamos se trajo a Annika, de Ombligo, que efectivamente tenía la mejor voz posible para lo que queríamos hacer. Sigo sin poder ver el vídeo sin que se me pongan los ojicos brillantes.
 
-<iframe width="100%" height="400" src="https://www.youtube.com/watch?v=i5WA-2jfB0Q" frameborder="0" allowfullscreen></iframe>
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/5QP82fpYAb4" frameborder="0" allowfullscreen></iframe>
 
 En Ecologistas (donde yo llevaba ya bastantes años) me dejaron total libertad para seguir con esto como quisiera, por cierto. Me dijeron "si en algún momento cuesta dinero, avisa" pero no había sido el caso.
 
-Como el tiempo no era lineal, hubo un año de silencio y después salieron las dos canciones en la misma semana. 
+Como el tiempo no era lineal, hubo un año de silencio y después salieron las dos canciones en la misma semana.
 
 Había un mensaje que quería haber mandado, en todo este proceso, y no podía. Porque en 2018, cuando empezó todo esto (y en 2021 que es donde vamos en la historia), Gatta Cattana ya había muerto. Creo que, por muy fuerte que lo estuviese petando, ella nos habría hecho un tema, pero llegamos tarde.
 
@@ -63,7 +60,7 @@ Escribí un mail en frío al formulario de contacto de la web de Gatta Cattana, 
 
 Me preguntó si quería que me mandase la grabación o ir yo a grabarla, y me lancé a la oportunidad de conocerla. Ese verano iba a ir a Andalucía, así que pasé una tarde con ella y su marido en el pueblo donde veraneaban. Ella, aún rota por su hija; yo (que no se lo dije, porque de aquella no hablaba de ello) por mi madre.
 
-Grabamos el poema en el salón de su casa de vacaciones, en un archivo.avi que he ido pasando de una carpeta a otra, de un portátil a otro, en estos cinco años. Esperando a que me parta un rayo para saber a quién pedirle una canción que cuadre con el poema de Ana. Escribí un par de mails en su día, a gente demasiado famosa, que no hizo caso (normal). 
+Grabamos el poema en el salón de su casa de vacaciones, en un archivo.avi que he ido pasando de una carpeta a otra, de un portátil a otro, en estos cinco años. Esperando a que me parta un rayo para saber a quién pedirle una canción que cuadre con el poema de Ana. Escribí un par de mails en su día, a gente demasiado famosa, que no hizo caso (normal).
 
 El tiempo no es lineal, y yo he pasado unos años en los que la energía que movía historias como esta no estaba. Ahora está volviendo, noto la savia que se me vuelve a mover dentro, y pienso: ¿cómo sigo con esto?
 

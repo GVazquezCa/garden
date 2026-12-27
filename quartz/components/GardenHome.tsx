@@ -26,7 +26,7 @@ export default (() => {
             inacabados que van creciendo con el tiempo, dentro de la filosofía del{" "}
             <em>Aprender en público</em>. Esta es una forma de decir que este es el sitio donde voy poniendo mis movidas, mis jardines,
             pero que todo está inacabado y lo iré editando, podando, con el tiempo.{" "}
-            <a href="https://www.psicologogestalt.es/la-terapia-gestalt-a-traves-de-un-poema/">Si os gusta, será maravilloso. Si no, no tendrá remedio.</a>
+            <a href="https://www.psicologogestalt.es/la-terapia-gestalt-a-traves-de-un-poema/">Si a alguien más le gusta, será maravilloso. Si no, no tendrá remedio.</a>
           </p>
         </div>
         <div class="garden-columnas" style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">

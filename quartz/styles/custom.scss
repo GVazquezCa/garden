@@ -396,4 +396,13 @@ article.wide-page {
   display: block;
   margin-top: 0.5rem;
 }
+// --- Estado y "publicado en" bajo el título ---
+.post-meta {
+  font-size: 0.8em;
+  color: var(--gray);
+  margin: -0.5rem 0 1.5rem;
+  .post-meta-estado {
+    font-style: italic;
+  }
+}
 }

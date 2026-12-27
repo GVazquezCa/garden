@@ -68,24 +68,24 @@ Este proyecto es de las cosas que más orgullosa me hacen sentir, y quiero segui
 
 Quedan muchos capítulos.
 
-Capítulo 1: Una ciudad grande y una niña pequeña.
-Capítulo 2: Una ciudad poco común y una pelea muy común.
-Capítulo 3: Una tempestad de juego y una tormenta de verdad.
-Capítulo 4: Un viejo callado y un joven parlanchín.
-Capítulo 5: Cuentos para muchos y cuentos para una.
-Capítulo 6: La cuenta esta equivocada, pero cuadra.
-Capítulo 7: Momo busca a sus amigos y se encuentra con un enemigo.
-Capítulo 8: Un montón de sueños y pocos reparos.
-Capítulo 9: Una buena asamblea, que no tiene lugar y una mala asamblea, que sí tiene lugar.
-Capítulo 10: Una persecución alocada y una huida tranquila.
-Capítulo 11: Cuando los malos tratan de hacer de lo malo lo mejor.
-Capítulo 12: Momo llega al lugar de donde viene el tiempo.
-Capítulo 13: Allí un día y aquí un año.
-Capítulo 14: Demasiada comida y muy pocas respuestas.
-Capítulo 15: Encontrado y perdido.
-Capítulo 16: Miseria en la abundancia.
-Capítulo 17: Mucho miedo y más valor.
-Capítulo 18: Cuando se prevé sin mirar atrás.
-Capítulo 19: Los encerrados han de decidirse.
-Capítulo 20: La persecución de los perseguidores.
-Capítulo 21: Un fin con el que comienza algo nuevo.
+- Capítulo 1: Una ciudad grande y una niña pequeña.
+- Capítulo 2: Una ciudad poco común y una pelea muy común.
+- Capítulo 3: Una tempestad de juego y una tormenta de verdad.
+- Capítulo 4: Un viejo callado y un joven parlanchín.
+- Capítulo 5: Cuentos para muchos y cuentos para una.
+- Capítulo 6: La cuenta esta equivocada, pero cuadra.
+- Capítulo 7: Momo busca a sus amigos y se encuentra con un enemigo.
+- Capítulo 8: Un montón de sueños y pocos reparos.
+- Capítulo 9: Una buena asamblea, que no tiene lugar y una mala asamblea, que sí tiene lugar.
+- Capítulo 10: Una persecución alocada y una huida tranquila.
+- Capítulo 11: Cuando los malos tratan de hacer de lo malo lo mejor.
+- Capítulo 12: Momo llega al lugar de donde viene el tiempo.
+- Capítulo 13: Allí un día y aquí un año.
+- Capítulo 14: Demasiada comida y muy pocas respuestas.
+- Capítulo 15: Encontrado y perdido.
+- Capítulo 16: Miseria en la abundancia.
+- Capítulo 17: Mucho miedo y más valor.
+- Capítulo 18: Cuando se prevé sin mirar atrás.
+- Capítulo 19: Los encerrados han de decidirse.
+- Capítulo 20: La persecución de los perseguidores.
+- Capítulo 21: Un fin con el que comienza algo nuevo.

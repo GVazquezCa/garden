@@ -1,5 +1,6 @@
 ---
 title: Ensayos
+cssclasses: [sin-lista]
 ---
 
 Artículos y textos sobre ecología, territorio, tecnología y otros temas.

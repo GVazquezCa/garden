@@ -45,7 +45,7 @@ En esta época yo le hablaba a mucha gente del disco de Momo, y había muchas of
 
 Como he dicho, la historia de este proyecto no es lineal, y los capítulos no van en orden, así que nunca sé cuál va a ser el siguiente capítulo ni el siguiente estilo. Me dijo, "me estoy imaginando un vals", y le dije "hazlo". Parece ser que los músicos se enredan entre ellos, y el día que grabamos se trajo a Annika, de Ombligo, que efectivamente tenía la mejor voz posible para lo que queríamos hacer. Sigo sin poder ver el vídeo sin que se me pongan los ojicos brillantes.
 
-<iframe width="100%" height="400" src="https://www.youtube.com/watch?v=i5WA-2jfB0Q&list=RDi5WA-2jfB0Q&start_radio=1" frameborder="0" allowfullscreen></iframe>
+<iframe width="100%" height="400" src="https://www.youtube.com/watch?v=i5WA-2jfB0Q" frameborder="0" allowfullscreen></iframe>
 
 En Ecologistas (donde yo llevaba ya bastantes años) me dejaron total libertad para seguir con esto como quisiera, por cierto. Me dijeron "si en algún momento cuesta dinero, avisa" pero no había sido el caso.
 

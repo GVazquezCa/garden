@@ -4,16 +4,12 @@ date: 2026-11-17
 descripcion: Innovación, reconocimiento y pallets
 tipo: ensayo
 estado: brote
-tags:
-  - pueblo
-  - woke
-  - deuda rural-urbana
 draft: false
 ---
 
 Las huertas que hay en las afueras de mi pueblo son un himno al "upcycling", la práctica que, a diferencia del "recycling" (reciclar), busca reutilizar cosas en lugar de tirarlas, evitando el consumo extra de recursos para procesar un residuo y construir un objeto nuevo.
 
-Es un "upcycling", además, especialmente bien hecho, porque genera objetos útiles y necesarios: los clásicos somieres que hacen de puerta metálica, cientos de recipientes de todo tipo recortados para alojar nuevos continentes o, mi favorito, una antigua piscina de plástico duro dada la vuelta que funciona como techo de un cobertizo. 
+Es un "upcycling", además, especialmente bien hecho, porque genera objetos útiles y necesarios: los clásicos somieres que hacen de puerta metálica, cientos de recipientes de todo tipo recortados para alojar nuevos continentes o, mi favorito, una antigua piscina de plástico dada la vuelta que funciona como techo de un cobertizo. 
 
 Se diferencia de mucho upcycling cuqui que puedes ver por internet, en el que parece que alguien casi haya generado esos residuos a posta. ¿Quién tiene cien cucharillas de plástico por casa para hacer una lámpara? ¿No sería mejor haber usado cien veces una cucharilla normal y dejar la lámpara desnuda?
 
@@ -29,8 +25,8 @@ Y cuando sus hijos (que alguno tiene huerta, pero sobre todo tienen el tractor g
 
 En este sentido, no creo que sea yo quien tiene que pedir disculpas. Creo que, en un mundo tan enmarañado, poliédrico, multinivel y bla, bla, bla, no hay nadie que esté en su casa pensando "pues debería pedir disculpas por esto", pero la herida está abierta. Para el señor de la piscina boca abajo, para su hijo con el Massey Ferguson con la banderita. 
 
-Cada vez menos gente conserva el tipo de conocimiento, el tipo de cultura que hay detrás de la piscina boca abajo. Creo que es necesario que haya quien la recoja, la impulse, le añada aquello que pueda servir de lo que hemos aprendido en estas décadas. Mi vida, en parte, trata de eso, y creo que está bien. Lo que querría es repartir el reconocimiento que supone y que no fuera desde la romantización, sino de una responsabilidad real. [En esta línea, cabe reconocer la paradoja de que el señor de la piscina boca abajo no tenga nombre, porque no me he atrevido a tratar de explicarle de qué estoy hablando, y no sé si tengo su permiso. Ahora que ya lo he escrito, espero poder enfrentarme mejor a mis miedos y, en el futuro, editar.]
+Cada vez menos gente conserva el tipo de conocimiento, el tipo de cultura que hay detrás de la piscina boca abajo. Creo que es necesario que haya quien la recoja, la impulse, le añada aquello que pueda servir de lo que hemos aprendido en estas décadas. Mi vida, en parte, trata de eso, y creo que está bien. Lo que querría es repartir el reconocimiento que supone y que no fuera desde la romantización, sino de una responsabilidad real.
 
 Me pregunto qué huertas harán sus hijos, los de los tractores, cuando se jubilen. 
 
-*Digo señores porque son casi todos señores. Las señoras hacen su propio upcycling, pero no en el huerto
+*Digo señores porque son casi todos señores. Las señoras hacen su propio upcycling, pero no tanto en el huerto

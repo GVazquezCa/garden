@@ -1,7 +1,7 @@
 ---
 title: La historia del disco de Momo
 date: 2026-12-01
-tipo: ensayo
+tipo: proyecto
 estado: brote
 draft: false
 ---
